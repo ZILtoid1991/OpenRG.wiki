@@ -1,4 +1,4 @@
-## struct RG_Bitmap_8, RG_Bitmap_16, and RG_Bitmap_32
+## struct RG_Bitmap_4, RG_Bitmap_8, RG_Bitmap_16, and RG_Bitmap_32
 
 Stores pixel data, top-left corner relative.
 
